@@ -109,7 +109,9 @@ export default function Footer() {
             {companyInfo.cin && <> · CIN: {companyInfo.cin}</>}
           </p>
           <p>Registered office: {companyInfo.address.registeredOffice}</p>
-          <p>Operating office: {companyInfo.address.corporateOffice}</p>
+          {companyInfo.address.corporateOffice && (
+            <p>Operating office: {companyInfo.address.corporateOffice}</p>
+          )}
           <p>
             Grievance Officer: {officer.name} ·{' '}
             <a href={`mailto:${officer.email}`} className="hover:text-white underline-offset-2 hover:underline">{officer.email}</a>{' '}

@@ -1,60 +1,90 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/x-icon" href="/logos/favicon.ico" />
-    <title>QvikLoan | Explore Personal & Business Loan Options</title>
-    <meta name="description" content="QvikLoan is a digital loan facilitation platform operated by Jatta M Kommerce Private Limited. Explore personal and business loan options; the lending institution decides eligibility, approval, rates and disbursement." />
-    <link rel="canonical" href="https://qvikloan.com/" />
-    <meta property="og:site_name" content="QvikLoan" />
-    <meta property="og:url" content="https://qvikloan.com/" />
-    <meta property="og:title" content="QvikLoan – Explore Personal and Business Loan Options" />
-    <meta property="og:description" content="Digital loan facilitation platform operated by Jatta M Kommerce Private Limited. QvikLoan is not a lender; loan decisions and terms are set by the lending institution." />
-    <meta property="og:image" content="https://qvikloan.com/logos/QvikLoan_Social.png" />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <!-- Keep in sync with src/data/companyInfo.js. Add lender details only once a lender is confirmed. -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "FinancialService",
-        "name": "QvikLoan",
-        "legalName": "Jatta M Kommerce Private Limited",
-        "identifier": "U58200MH2024PTC428411",
-        "url": "https://qvikloan.com/",
-        "logo": "https://qvikloan.com/logos/QvikLoan_Social.png",
-        "description": "Digital loan facilitation platform. QvikLoan is not a bank or NBFC and does not lend.",
-        "telephone": "+91-9403891692",
-        "email": "help@qvikloan.com",
-        "areaServed": "IN",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "220, 1st Floor, Citi Mall, New Link Road, Andheri (W)",
-          "addressLocality": "Mumbai",
-          "addressRegion": "Maharashtra",
-          "postalCode": "400053",
-          "addressCountry": "IN"
-        }
-      }
-    </script>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/logos/favicon.ico" />
 
-    <!-- Google Fonts: Manrope (Headings: 600, 700, 800) & Inter (Body: 400, 500, 600) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
-  </head>
-  <body class="bg-neutral-bg text-neutral-text font-sans antialiased selection:bg-royal-soft selection:text-royal">
-    <div id="root"></div>
-    <!-- Shown only when JavaScript is off (and to crawlers that do not run it). Keep in sync with src/data/companyInfo.js. -->
-    <noscript>
-      <div style="max-width:720px;margin:40px auto;padding:0 16px;font-family:Arial,sans-serif;line-height:1.6;color:#202B3C">
-        <h1>QvikLoan</h1>
-        <p>QvikLoan is a digital loan facilitation platform operated by Jatta M Kommerce Private Limited. QvikLoan is not a bank or NBFC and does not lend. Final loan eligibility, approval, interest rates, charges, repayment terms and disbursement are decided by the lending institution. Submitting an enquiry does not guarantee approval.</p>
-        <p>CIN: U58200MH2024PTC428411. Registered address: 220, 1st Floor, Citi Mall, New Link Road, Andheri (W), Mumbai - 400053, Maharashtra, India. Operating office: Jatta M Kommerce Pvt Ltd, REGUS, Unit No 2201A, 22nd Floor, World Trade Center, Brigade Gateway Campus, Malleswaram (W), Bangalore - 560055, Karnataka, India. Email: help@qvikloan.com. Phone: +91 9403891692.</p>
-        <p>Please enable JavaScript to use this website. <a href="/privacy-policy">Privacy Policy</a> · <a href="/terms-and-conditions">Terms and Conditions</a> · <a href="/disclaimer">Financial Disclaimer</a> · <a href="/refund-policy">Refund &amp; Cancellation Policy</a> · <a href="/grievance-redressal">Grievance Redressal</a> · <a href="/contact-us">Contact Us</a></p>
-      </div>
-    </noscript>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+  <title>QvikLoan | Explore Personal & Business Loan Options</title>
+
+  <meta name="description" content="QvikLoan is a digital loan facilitation platform operated by Jatta M Kommerce Private Limited. Explore personal and business loan options; the lending institution decides eligibility, approval, rates and disbursement." />
+
+  <link rel="canonical" href="https://qvikloan.com/" />
+  <meta property="og:site_name" content="QvikLoan" />
+  <meta property="og:url" content="https://qvikloan.com/" />
+  <meta property="og:title" content="QvikLoan – Explore Personal and Business Loan Options" />
+  <meta property="og:description" content="Digital loan facilitation platform operated by Jatta M Kommerce Private Limited. QvikLoan is not a lender; loan decisions and terms are set by the lending institution." />
+  <meta property="og:image" content="https://qvikloan.com/logos/QvikLoan_Social.png" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Company structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FinancialService",
+    "name": "QvikLoan",
+    "legalName": "Jatta M Kommerce Private Limited",
+    "identifier": "U58200MH2024PTC428411",
+    "url": "https://qvikloan.com/",
+    "logo": "https://qvikloan.com/logos/QvikLoan_Social.png",
+    "description": "Digital loan facilitation platform. QvikLoan is not a bank or NBFC and does not lend.",
+    "telephone": "+91-9403891692",
+    "email": "help@qvikloan.com",
+    "areaServed": "IN",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "220, 1st Floor, Citi Mall, New Link Road, Andheri (W)",
+      "addressLocality": "Mumbai",
+      "addressRegion": "Maharashtra",
+      "postalCode": "400053",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body class="bg-neutral-bg text-neutral-text font-sans antialiased selection:bg-royal-soft selection:text-royal">
+  <div id="root"></div>
+
+  <!-- Fallback for users with JavaScript disabled -->
+  <noscript>
+    <div style="max-width:720px;margin:40px auto;padding:0 16px;font-family:Arial,sans-serif;line-height:1.6;color:#202B3C">
+      <h1>QvikLoan</h1>
+
+      <p>
+        QvikLoan is a digital loan facilitation platform operated by Jatta M Kommerce Private Limited.
+        QvikLoan is not a bank or NBFC and does not lend.
+        Final loan eligibility, approval, interest rates, charges, repayment terms and disbursement
+        are decided by the lending institution. Submitting an enquiry does not guarantee approval.
+      </p>
+
+      <p>
+        CIN: U58200MH2024PTC428411.
+        Registered address: 220, 1st Floor, Citi Mall, New Link Road,
+        Andheri (W), Mumbai - 400053, Maharashtra, India.
+        Email: help@qvikloan.com.
+        Phone: +91 9403891692.
+      </p>
+
+      <p>
+        Please enable JavaScript to use this website.
+        <a href="/privacy-policy">Privacy Policy</a> ·
+        <a href="/terms-and-conditions">Terms and Conditions</a> ·
+        <a href="/disclaimer">Financial Disclaimer</a> ·
+        <a href="/refund-policy">Refund &amp; Cancellation Policy</a> ·
+        <a href="/grievance-redressal">Grievance Redressal</a> ·
+        <a href="/contact-us">Contact Us</a>
+      </p>
+    </div>
+  </noscript>
+
+  <script type="module" src="/src/main.jsx"></script>
+</body>
 </html>

@@ -140,7 +140,9 @@ export default function AboutUsPage() {
               </a>
             </Detail>
             <Detail label="Registered office" wide>{companyInfo.address.registeredOffice}</Detail>
-            <Detail label="Operating (corporate) office" wide>{companyInfo.address.corporateOffice}</Detail>
+            {companyInfo.address.corporateOffice && (
+              <Detail label="Operating (corporate) office" wide>{companyInfo.address.corporateOffice}</Detail>
+            )}
             <Detail label="Customer support email">
               <a href={`mailto:${companyInfo.email}`} className="text-royal hover:underline">{companyInfo.email}</a>
             </Detail>

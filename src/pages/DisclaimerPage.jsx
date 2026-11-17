@@ -102,7 +102,9 @@ export default function DisclaimerPage() {
           <dt className="font-semibold text-navy">Operated by</dt><dd>{companyInfo.name}</dd>
           {companyInfo.cin && (<><dt className="font-semibold text-navy">CIN</dt><dd>{companyInfo.cin}</dd></>)}
           <dt className="font-semibold text-navy">Registered office</dt><dd>{companyInfo.address.registeredOffice}</dd>
-          <dt className="font-semibold text-navy">Operating office</dt><dd>{companyInfo.address.corporateOffice}</dd>
+          {companyInfo.address.corporateOffice && (
+            <><dt className="font-semibold text-navy">Operating office</dt><dd>{companyInfo.address.corporateOffice}</dd></>
+          )}
           <dt className="font-semibold text-navy">Contact</dt><dd>{companyInfo.email} · {companyInfo.phone}</dd>
         </dl>
       </LegalSection>

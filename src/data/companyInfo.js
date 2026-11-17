@@ -18,7 +18,7 @@ export const companyInfo = {
 
   address: {
     registeredOffice: '220, 1st Floor, Citi Mall, New Link Road, Andheri (W), Mumbai - 400053, Maharashtra, India',
-    corporateOffice: 'Jatta M Kommerce Pvt Ltd, REGUS, Unit No 2201A, 22nd Floor, World Trade Center, Brigade Gateway Campus, Malleswaram (W), Bangalore - 560055, Karnataka, India',
+    corporateOffice: null,
   },
 
   grievanceOfficer: {
@@ -26,7 +26,7 @@ export const companyInfo = {
     designation: 'Grievance Redressal Officer, Jatta M Kommerce Private Limited',
     email: 'amit.qvikloan@gmail.com',
     phone: '+91 9403891692',
-    address: 'Jatta M Kommerce Pvt Ltd, REGUS, Unit No 2201A, 22nd Floor, World Trade Center, Brigade Gateway Campus, Malleswaram (W), Bangalore - 560055, Karnataka, India',
+    address: '220, 1st Floor, Citi Mall, New Link Road, Andheri (W), Mumbai - 400053, Maharashtra, India',
   },
 
   // PENDING (business confirmation): service commitments shown on the Grievance page.

@@ -45,7 +45,7 @@ export default function ChatWidget() {
 
       {/* 2. Floating AI Assistant (Bottom-Right, waving video/avatar, +4% scale) */}
       <div className="fixed bottom-0 right-2 sm:right-6 z-50 pointer-events-none">
-        
+
         {/* Glassmorphic Speech Bubble / Callout Prompt */}
         {!isOpen && !bubbleDismissed && (
           <div
@@ -109,7 +109,7 @@ export default function ChatWidget() {
         {/* 3. Open Chat Window — Redesigned with True Site Glassmorphism */}
         {isOpen && (
           <div className="pointer-events-auto fixed sm:absolute bottom-0 sm:bottom-3 right-0 sm:right-0 w-full sm:w-[410px] h-[88vh] sm:h-[min(620px,calc(100vh-90px))] backdrop-blur-2xl bg-white/95 rounded-t-3xl sm:rounded-3xl shadow-[0_25px_70px_-10px_rgba(15,74,168,0.35),0_0_0_1px_rgba(53,106,230,0.18)] border border-white/80 flex flex-col overflow-hidden animate-in fade-in slide-in-from-bottom-4 duration-200 z-50">
-            
+
             {/* Glassmorphic Fintech Header Matching Site Theme */}
             <div className="flex items-center justify-between px-4 sm:px-5 py-3.5 bg-gradient-to-r from-navy via-navy to-[#1e3a8a] text-white border-b border-white/10 shadow-sm shrink-0">
               <div className="flex items-center gap-3">

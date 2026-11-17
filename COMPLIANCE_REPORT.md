@@ -12,8 +12,7 @@ Date: 5 November 2026. For the company's management, its lawyer and whoever runs
 | Placeholder text for the CIN and officer name: 0 matches | Pass | Same search |
 | CIN U58200MH2024PTC428411 in Footer, About, Privacy, Terms | Pass | Also on Contact and Disclaimer |
 | Grievance Officer Amit and amit.qvikloan@gmail.com in Footer, Grievance, Privacy, Terms | Pass | Also on About |
-| Bangalore REGUS address in Footer, About, Contact, Grievance, Privacy, Terms, Disclaimer | Pass | Checked in each page's main content |
-| Mumbai registered address on the same pages | Pass | On Grievance it appears in the footer only, since your brief sets the officer's postal address to Bangalore |
+| Mumbai registered address in Footer, About, Contact, Grievance, Privacy, Terms, Disclaimer | Pass | Checked in each page's main content |
 | No page says "participating lenders" as if lenders exist | Pass | 0 matches on 14 pages at desktop and phone size |
 | Enquiry form has 4 new checkboxes, none ticked, 3 mandatory | Pass | Submitting with 0 or 2 of the 3 required boxes is refused |
 | `api/config.php` exists | Pass | Deployed with the site and blocked from the web (returns 403) |
@@ -68,7 +67,7 @@ No Meta page we could find lists a "Financial Services Authorization" with set d
 
 ## Details supplied by the company
 
-The CIN, Bangalore address and Grievance Officer are used exactly as you gave them. We did not check them against MCA records. Two suggestions for credibility with reviewers: give the officer's full name, not just "Amit", and use a company mailbox rather than a Gmail address.
+The CIN, Mumbai address and Grievance Officer are used exactly as you gave them. We did not check them against MCA records. Two suggestions for credibility with reviewers: give the officer's full name, not just "Amit", and use a company mailbox rather than a Gmail address.
 
 These commitments now on the site need the company's confirmation: contact within 24 working hours, complaints resolved in 7 working days (support) and 15 days (officer), records kept for 24 months, and no money taken from borrowers.
 

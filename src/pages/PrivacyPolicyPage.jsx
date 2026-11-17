@@ -100,7 +100,7 @@ export default function PrivacyPolicyPage() {
         <p>
           QvikLoan (<a href={companyInfo.website} className="text-royal underline">qvikloan.com</a>) is operated by{' '}
           <strong>{companyInfo.name}</strong> (“we”, “us”), CIN: {companyInfo.cin}, Registered address:{' '}
-          {companyInfo.address.registeredOffice}. Operating office: {companyInfo.address.corporateOffice}. We decide why
+          {companyInfo.address.registeredOffice}.{companyInfo.address.corporateOffice ? ` Operating office: ${companyInfo.address.corporateOffice}.` : ''} We decide why
           and how your personal information is processed on this website, so we are responsible for it.
         </p>
         <p>

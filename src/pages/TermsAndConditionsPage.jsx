@@ -56,8 +56,7 @@ export default function TermsAndConditionsPage() {
       <LegalSection id="acceptance" number={1} title="About these terms">
         <p>
           These terms apply when you use qvikloan.com (“QvikLoan”), which is operated by <strong>{companyInfo.name}</strong>{' '}
-          (“we”, “us”), CIN: {companyInfo.cin}, Registered address: {companyInfo.address.registeredOffice}. Operating
-          office: {companyInfo.address.corporateOffice}. By using the website or submitting a form, you agree to
+          (“we”, “us”), CIN: {companyInfo.cin}, Registered address: {companyInfo.address.registeredOffice}.{companyInfo.address.corporateOffice ? ` Operating office: ${companyInfo.address.corporateOffice}.` : ''} By using the website or submitting a form, you agree to
           these terms. If you do not agree, please do not use the website.
         </p>
       </LegalSection>
@@ -203,8 +202,7 @@ export default function TermsAndConditionsPage() {
 
       <LegalSection id="contact" number={19} title="Contact">
         <p>
-          {companyInfo.name}, CIN: {companyInfo.cin}. Registered address: {companyInfo.address.registeredOffice}. Operating
-          office: {companyInfo.address.corporateOffice}. Email{' '}
+          {companyInfo.name}, CIN: {companyInfo.cin}. Registered address: {companyInfo.address.registeredOffice}.{companyInfo.address.corporateOffice ? ` Operating office: ${companyInfo.address.corporateOffice}.` : ''} Email{' '}
           <a href={`mailto:${companyInfo.email}`} className="text-royal font-semibold underline">{companyInfo.email}</a>,
           phone {companyInfo.phone}, {companyInfo.operatingHours}. Grievance Officer: {companyInfo.grievanceOfficer.name},{' '}
           <a href={`mailto:${companyInfo.grievanceOfficer.email}`} className="text-royal font-semibold underline">{companyInfo.grievanceOfficer.email}</a>,{' '}

@@ -64,7 +64,9 @@ export default function ContactUsPage() {
               {companyInfo.cin && <span className="block font-normal text-neutral-muted">CIN: {companyInfo.cin}</span>}
             </ContactRow>
             <ContactRow icon={MapPin} label="Registered office">{companyInfo.address.registeredOffice}</ContactRow>
-            <ContactRow icon={MapPin} label="Operating (corporate) office">{companyInfo.address.corporateOffice}</ContactRow>
+            {companyInfo.address.corporateOffice && (
+              <ContactRow icon={MapPin} label="Operating (corporate) office">{companyInfo.address.corporateOffice}</ContactRow>
+            )}
           </div>
 
           <div className="rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm text-amber-950 space-y-2">
