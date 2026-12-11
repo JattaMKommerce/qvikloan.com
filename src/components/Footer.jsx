@@ -113,9 +113,7 @@ export default function Footer() {
             <p>Operating office: {companyInfo.address.corporateOffice}</p>
           )}
           <p>
-            Grievance Officer: {officer.name} ·{' '}
-            <a href={`mailto:${officer.email}`} className="hover:text-white underline-offset-2 hover:underline">{officer.email}</a>{' '}
-            · {officer.phone}
+            Grievance Officer: {officer.name} · {officer.phone}
           </p>
           {/* Filled from data/lendersData.js: only verified lenders ever appear here */}
           {participatingLenders.length > 0 ? (
