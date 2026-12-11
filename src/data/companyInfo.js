@@ -22,9 +22,9 @@ export const companyInfo = {
   },
 
   grievanceOfficer: {
-    name: 'Amit',
+    name: 'Revansiddappa',
     designation: 'Grievance Redressal Officer, Jatta M Kommerce Private Limited',
-    email: 'amit.qvikloan@gmail.com',
+    email: 'grievance.qvikloan@gmail.com',
     phone: '+91 9403891692',
     address: '220, 1st Floor, Citi Mall, New Link Road, Andheri (W), Mumbai - 400053, Maharashtra, India',
   },

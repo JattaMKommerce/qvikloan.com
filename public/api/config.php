@@ -25,7 +25,7 @@ $settings = [
 
     // Inboxes for the Contact Us form and the Grievance form. Separate several with commas.
     'support_email' => 'help@qvikloan.com',
-    'grievance_email' => 'amit.qvikloan@gmail.com, help@qvikloan.com',
+    'grievance_email' => 'grievance.qvikloan@gmail.com, help@qvikloan.com',
 
     // Websites allowed to submit the forms.
     'allowed_origins' => [
